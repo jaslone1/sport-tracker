@@ -5,234 +5,33 @@ game_id,season,week,home_team,away_team,home_classification,away_classification,
 401908293,2026,3,Wayland Baptist,Howard Payne,,iii,,American Southwest,0,2026-09-19T21:00:00.000Z
 401908370,2026,7,McMurry,Westgate Christian University,iii,,American Southwest,,0,2026-10-17T17:00:00.000Z
 401873412,2026,11,The College of New Jersey,Kean,iii,iii,New Jersey,New Jersey,0,2026-11-14T05:00:00.000Z
-401866465,2026,12,Western Michigan,Eastern Michigan,fbs,fbs,Mid-American,Mid-American,0,2026-11-17T23:00:00.000Z
-401866464,2026,12,Ohio,Ball State,fbs,fbs,Mid-American,Mid-American,0,2026-11-18T00:00:00.000Z
-401866466,2026,12,Kent State,Miami (OH),fbs,fbs,Mid-American,Mid-American,0,2026-11-18T00:00:00.000Z
-401866467,2026,12,Massachusetts,Akron,fbs,fbs,Mid-American,Mid-American,0,2026-11-19T00:00:00.000Z
-401866469,2026,12,Buffalo,Central Michigan,fbs,fbs,Mid-American,Mid-American,0,2026-11-19T00:30:00.000Z
-401868323,2026,12,Nicholls,SE Louisiana,fcs,fcs,Southland,Southland,0,2026-11-20T00:00:00.000Z
-401868314,2026,12,Stephen F. Austin,Northwestern State,fcs,fcs,Southland,Southland,0,2026-11-20T00:00:00.000Z
-401862830,2026,12,Temple,Rice,fbs,fbs,American Athletic,American Athletic,0,2026-11-20T00:30:00.000Z
-401856869,2026,12,UCF,Iowa State,fbs,fbs,Big 12,Big 12,0,2026-11-20T23:00:00.000Z
-401858303,2026,12,Duke,Clemson,fbs,fbs,ACC,ACC,0,2026-11-21T00:30:00.000Z
-401866468,2026,12,Toledo,Bowling Green,fbs,fbs,Mid-American,Mid-American,0,2026-11-21T00:30:00.000Z
-401858529,2026,12,Michigan State,Oregon,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T01:00:00.000Z
-401864545,2026,12,Air Force,UTEP,fbs,fbs,Mountain West,Mountain West,0,2026-11-21T01:00:00.000Z
-401864542,2026,12,Wyoming,New Mexico,fbs,fbs,Mountain West,Mountain West,0,2026-11-21T02:00:00.000Z
-401862834,2026,12,Navy,Memphis,fbs,fbs,American Athletic,American Athletic,0,2026-11-21T17:00:00.000Z
-401856748,2026,12,Florida,Vanderbilt,fbs,fbs,SEC,SEC,0,2026-11-21T17:00:00.000Z
-401862831,2026,12,Army,East Carolina,fbs,fbs,American Athletic,American Athletic,0,2026-11-21T17:00:00.000Z
-401858531,2026,12,Nebraska,Ohio State,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T17:00:00.000Z
-401858530,2026,12,Minnesota,Northwestern,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T17:00:00.000Z
-401856749,2026,12,Ole Miss,Wofford,fbs,fcs,SEC,Southern,0,2026-11-21T17:00:00.000Z
-401862835,2026,12,Tulane,North Texas,fbs,fbs,American Athletic,American Athletic,0,2026-11-21T17:00:00.000Z
-401866700,2026,12,Merrimack,Sacred Heart,fcs,fcs,FCS Independents,Coastal Athletic,0,2026-11-21T17:00:00.000Z
-401872643,2026,12,Mercyhurst,New Haven,fcs,fcs,NEC,NEC,0,2026-11-21T17:00:00.000Z
-401867825,2026,12,Columbia,Cornell,fcs,fcs,Ivy,Ivy,0,2026-11-21T17:00:00.000Z
-401867906,2026,12,Central Connecticut,Duquesne,fcs,fcs,NEC,NEC,0,2026-11-21T17:00:00.000Z
-401934527,2026,12,Susquehanna,Eastern,iii,iii,Landmark Conference,Mid Atlantic,0,2026-11-21T17:00:00.000Z
-401934526,2026,12,Trinity (CT),Rensselaer,iii,iii,NESCAC,Liberty League,0,2026-11-21T17:00:00.000Z
-401934525,2026,12,Amherst,Bridgewater State,iii,iii,NESCAC,MSCAC,0,2026-11-21T17:00:00.000Z
-401858533,2026,12,Purdue,Wisconsin,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T17:00:00.000Z
-401858309,2026,12,Boston College,Syracuse,fbs,fbs,ACC,ACC,0,2026-11-21T17:00:00.000Z
-401867927,2026,12,Stonehill,Wagner,fcs,fcs,NEC,NEC,0,2026-11-21T17:00:00.000Z
-401866695,2026,12,Stony Brook,Hampton,fcs,fcs,Coastal Athletic,Coastal Athletic,0,2026-11-21T17:00:00.000Z
-401866694,2026,12,North Carolina A&T,UAlbany,fcs,fcs,Coastal Athletic,Coastal Athletic,0,2026-11-21T17:00:00.000Z
-401868380,2026,12,VMI,Furman,fcs,fcs,Southern,Southern,0,2026-11-21T17:00:00.000Z
-401856866,2026,12,Kansas,BYU,fbs,fbs,Big 12,Big 12,0,2026-11-21T17:00:00.000Z
-401858310,2026,12,Georgia Tech,Wake Forest,fbs,fbs,ACC,ACC,0,2026-11-21T17:00:00.000Z
-401856867,2026,12,Cincinnati,Colorado,fbs,fbs,Big 12,Big 12,0,2026-11-21T17:00:00.000Z
-401867965,2026,12,Norfolk State,Howard,fcs,fcs,MEAC,MEAC,0,2026-11-21T17:00:00.000Z
-401867915,2026,12,Robert Morris,Long Island University,fcs,fcs,NEC,NEC,0,2026-11-21T17:00:00.000Z
-401872619,2026,12,Princeton,Pennsylvania,fcs,fcs,Ivy,Ivy,0,2026-11-21T17:00:00.000Z
-401868039,2026,12,Richmond,William & Mary,fcs,fcs,Patriot,Patriot,0,2026-11-21T17:00:00.000Z
-401868015,2026,12,Holy Cross,Fordham,fcs,fcs,Patriot,Patriot,0,2026-11-21T17:00:00.000Z
-401858305,2026,12,Virginia,North Carolina,fbs,fbs,ACC,ACC,0,2026-11-21T17:30:00.000Z
-401868032,2026,12,Lafayette,Lehigh,fcs,fcs,Patriot,Patriot,0,2026-11-21T17:30:00.000Z
-401866699,2026,12,Maine,New Hampshire,fcs,fcs,Coastal Athletic,Coastal Athletic,0,2026-11-21T18:00:00.000Z
-401868396,2026,12,Western Carolina,The Citadel,fcs,fcs,Southern,Southern,0,2026-11-21T18:00:00.000Z
-401868253,2026,12,Presbyterian,Dayton,fcs,fcs,Pioneer,Pioneer,0,2026-11-21T18:00:00.000Z
-401868226,2026,12,Davidson,Marist,fcs,fcs,Pioneer,Pioneer,0,2026-11-21T18:00:00.000Z
-401868218,2026,12,Butler,Morehead State,fcs,fcs,Pioneer,Pioneer,0,2026-11-21T18:00:00.000Z
-401868178,2026,12,Eastern Illinois,Charleston Southern,fcs,fcs,OVC,OVC,0,2026-11-21T18:00:00.000Z
-401868021,2026,12,Villanova,Georgetown,fcs,fcs,Patriot,Patriot,0,2026-11-21T18:00:00.000Z
-401867998,2026,12,Bucknell,Colgate,fcs,fcs,Patriot,Patriot,0,2026-11-21T18:00:00.000Z
-401867854,2026,12,Illinois State,South Dakota,fcs,fcs,MVFC,MVFC,0,2026-11-21T18:00:00.000Z
-401866698,2026,12,Towson,Elon,fcs,fcs,Coastal Athletic,Coastal Athletic,0,2026-11-21T18:00:00.000Z
-401866697,2026,12,Campbell,Monmouth,fcs,fcs,Coastal Athletic,Coastal Athletic,0,2026-11-21T18:00:00.000Z
-401866696,2026,12,Bryant,Rhode Island,fcs,fcs,Coastal Athletic,Coastal Athletic,0,2026-11-21T18:00:00.000Z
-401867812,2026,12,Dartmouth,Brown,fcs,fcs,Ivy,Ivy,0,2026-11-21T18:00:00.000Z
-401934529,2026,12,Slippery Rock,Charleston (WV),ii,ii,Pennsylvania State Athletic,Mountain East,0,2026-11-21T18:00:00.000Z
-401934533,2026,12,Benedict,Newberry,ii,ii,SIAC,South Atlantic,0,2026-11-21T18:00:00.000Z
-401934557,2026,12,Ferris State,Truman State,ii,ii,GLIAC,Great Lakes,0,2026-11-21T18:00:00.000Z
-401934531,2026,12,Kutztown,Fayetteville State,ii,ii,Pennsylvania State Athletic,CIAA,0,2026-11-21T18:00:00.000Z
-401934555,2026,12,Valdosta State,Edward Waters,ii,ii,Gulf South,SIAC,0,2026-11-21T18:00:00.000Z
-401934559,2026,12,Northwood,Grand Valley State,ii,ii,Great Midwest Athletic,GLIAC,0,2026-11-21T18:00:00.000Z
-401934532,2026,12,East Stroudsburg,Assumption,ii,ii,Pennsylvania State Athletic,Northeast 10,0,2026-11-21T18:00:00.000Z
-401934556,2026,12,Kentucky State,Carson Newman,ii,ii,SIAC,South Atlantic,0,2026-11-21T18:00:00.000Z
-401934560,2026,12,Michigan Tech,Minnesota State,ii,ii,GLIAC,Northern Sun,0,2026-11-21T18:00:00.000Z
-401934530,2026,12,Virginia Union,California (PA),ii,ii,CIAA,Pennsylvania State Athletic,0,2026-11-21T18:00:00.000Z
-401934534,2026,12,UNC Pembroke,Central State,ii,ii,Carolinas,SIAC,0,2026-11-21T18:00:00.000Z
-401934558,2026,12,Findlay,Augustana (SD),ii,ii,Great Midwest Athletic,Northern Sun,0,2026-11-21T18:00:00.000Z
-401934522,2026,12,Benedictine (IL),Hanover,iii,iii,NACC,Heartland,0,2026-11-21T18:00:00.000Z
-401934523,2026,12,Heidelberg,Monmouth (IL),iii,iii,Ohio,Midwest,0,2026-11-21T18:00:00.000Z
-401934524,2026,12,Wartburg,Northwestern (MN),iii,iii,American Rivers,Upper Midwest,0,2026-11-21T18:00:00.000Z
-401934528,2026,12,Hardin Simmons,Texas Lutheran,iii,iii,American Southwest,Southern Collegiate Athletic,0,2026-11-21T18:00:00.000Z
-401856868,2026,12,West Virginia,Houston,fbs,fbs,Big 12,Big 12,0,2026-11-21T18:00:00.000Z
-401856750,2026,12,Mississippi State,Tennessee Tech,fbs,fcs,SEC,Southern,0,2026-11-21T18:00:00.000Z
-401871080,2026,12,Liberty,Western Kentucky,fbs,fbs,Conference USA,Conference USA,0,2026-11-21T18:00:00.000Z
-401868193,2026,12,Gardner-Webb,Tennessee State,fcs,fcs,OVC,OVC,0,2026-11-21T18:30:00.000Z
-401867959,2026,12,South Carolina State,Delaware State,fcs,fcs,MEAC,MEAC,0,2026-11-21T18:30:00.000Z
-401867873,2026,12,Murray State,Northern Iowa,fcs,fcs,MVFC,MVFC,0,2026-11-21T19:00:00.000Z
-401868117,2026,12,Montana State,Montana,fcs,fcs,Big Sky,Big Sky,0,2026-11-21T19:00:00.000Z
-401868059,2026,12,Abilene Christian,Eastern Kentucky,fcs,fcs,UAC,UAC,0,2026-11-21T19:00:00.000Z
-401867881,2026,12,North Dakota,Southern Illinois,fcs,fcs,MVFC,MVFC,0,2026-11-21T19:00:00.000Z
-401871079,2026,12,Jacksonville State,Missouri State,fbs,fbs,Conference USA,Conference USA,0,2026-11-21T19:00:00.000Z
-401868283,2026,12,Valparaiso,St. Thomas (MN),fcs,fcs,Pioneer,Pioneer,0,2026-11-21T19:00:00.000Z
-401934564,2026,12,Northwest Missouri State,Ouachita Baptist,ii,ii,Mid America,Great American,0,2026-11-21T19:00:00.000Z
-401934563,2026,12,Harding,Washburn,ii,ii,Great American,Mid America,0,2026-11-21T19:00:00.000Z
-401868203,2026,12,Southeast Missouri State,UT Martin,fcs,fcs,OVC,OVC,0,2026-11-21T19:00:00.000Z
-401867971,2026,12,North Carolina Central,Morgan State,fcs,fcs,MEAC,MEAC,0,2026-11-21T19:00:00.000Z
-401868244,2026,12,West Georgia,West Florida,fcs,fcs,UAC,UAC,0,2026-11-21T19:00:00.000Z
-401856746,2026,12,Alabama,Chattanooga,fbs,fcs,SEC,Southern,0,2026-11-21T19:00:00.000Z
-401871081,2026,12,Sam Houston,Middle Tennessee,fbs,fbs,Conference USA,Conference USA,0,2026-11-21T19:00:00.000Z
-401891330,2026,12,Southern Utah,Chicago State,fcs,fcs,Big Sky,FCS Independents,0,2026-11-21T19:00:00.000Z
-401862832,2026,12,Tulsa,Charlotte,fbs,fbs,American Athletic,American Athletic,0,2026-11-21T19:00:00.000Z
-401869929,2026,12,App State,UL Monroe,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-21T19:30:00.000Z
-401858527,2026,12,Illinois,Iowa,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T19:30:00.000Z
-401862833,2026,12,Florida Atlantic,South Florida,fbs,fbs,American Athletic,American Athletic,0,2026-11-21T19:30:00.000Z
-401871078,2026,12,Kennesaw State,Florida International,fbs,fbs,Conference USA,Conference USA,0,2026-11-21T20:00:00.000Z
-401868365,2026,12,Alcorn State,Jackson State,fcs,fcs,SWAC,SWAC,0,2026-11-21T20:00:00.000Z
-401871077,2026,12,New Mexico State,Delaware,fbs,fbs,Conference USA,Conference USA,0,2026-11-21T20:00:00.000Z
-401869946,2026,12,Louisiana,Coastal Carolina,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-21T20:00:00.000Z
-401867864,2026,12,South Dakota State,Indiana State,fcs,fcs,MVFC,MVFC,0,2026-11-21T20:00:00.000Z
-401868352,2026,12,Mercer,East Tennessee State,fcs,fcs,Southern,Southern,0,2026-11-21T20:00:00.000Z
-401868304,2026,12,Mississippi Valley State,Alabama A&M,fcs,fcs,SWAC,SWAC,0,2026-11-21T20:00:00.000Z
-401868208,2026,12,Lindenwood,Western Illinois,fcs,fcs,OVC,OVC,0,2026-11-21T20:00:00.000Z
-401934561,2026,12,CSU Pueblo,Midwestern State,ii,ii,Rocky Mountain,Lone Star,0,2026-11-21T20:00:00.000Z
-401868167,2026,12,Weber State,Utah Tech,fcs,fcs,Big Sky,Big Sky,0,2026-11-21T20:00:00.000Z
-401934521,2026,12,Claremont Mudd Scripps,Huntingdon,iii,iii,So. Cal.,USA South,0,2026-11-21T20:00:00.000Z
-401868353,2026,12,Alabama State,Prairie View A&M,fcs,fcs,SWAC,SWAC,0,2026-11-21T20:00:00.000Z
-401861968,2026,12,UConn,Old Dominion,fbs,fbs,FBS Independents,Sun Belt,0,2026-11-21T20:30:00.000Z
-401856754,2026,12,Tennessee,LSU,fbs,fbs,SEC,SEC,0,2026-11-21T20:30:00.000Z
-401856755,2026,12,Texas,Arkansas,fbs,fbs,SEC,SEC,0,2026-11-21T20:30:00.000Z
-401858304,2026,12,Florida State,NC State,fbs,fbs,ACC,ACC,0,2026-11-21T20:30:00.000Z
-401858535,2026,12,Washington,Indiana,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T20:30:00.000Z
-401856747,2026,12,Auburn,Samford,fbs,fcs,SEC,Southern,0,2026-11-21T20:30:00.000Z
-401858532,2026,12,Penn State,Rutgers,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T20:30:00.000Z
-401856871,2026,12,Baylor,Texas Tech,fbs,fbs,Big 12,Big 12,0,2026-11-21T20:30:00.000Z
-401867844,2026,12,Harvard,Yale,fcs,fcs,Ivy,Ivy,1,2026-11-21T20:30:00.000Z
-401858528,2026,12,Michigan,UCLA,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T20:30:00.000Z
-401868947,2026,12,Bethune-Cookman,Florida A&M,fcs,fcs,SWAC,SWAC,1,2026-11-21T20:30:00.000Z
-401856752,2026,12,Oklahoma,Texas A&M,fbs,fbs,SEC,SEC,0,2026-11-21T20:45:00.000Z
-401864543,2026,12,North Dakota State,Northern Illinois,fbs,fbs,Mountain West,Mountain West,0,2026-11-21T21:00:00.000Z
-401934562,2026,12,Central Washington,Western Colorado,ii,ii,Lone Star,Rocky Mountain,0,2026-11-21T21:00:00.000Z
-401869149,2026,12,East Texas A&M,Incarnate Word,fcs,fcs,Southland,Southland,0,2026-11-21T21:00:00.000Z
-401868941,2026,12,Texas Southern,Arkansas-Pine Bluff,fcs,fcs,SWAC,SWAC,0,2026-11-21T21:00:00.000Z
-401869958,2026,12,Marshall,Georgia State,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-21T21:00:00.000Z
-401871101,2026,12,Southern Miss,South Alabama,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-21T21:00:00.000Z
-401868083,2026,12,UC Davis,Cal Poly,fcs,fcs,Big Sky,Big Sky,0,2026-11-21T21:00:00.000Z
-401868092,2026,12,Eastern Washington,Portland State,fcs,fcs,Big Sky,Big Sky,0,2026-11-21T21:00:00.000Z
-401868128,2026,12,Northern Arizona,Northern Colorado,fcs,fcs,Big Sky,Big Sky,0,2026-11-21T21:00:00.000Z
-401868234,2026,12,North Alabama,Tarleton State,fcs,fcs,UAC,UAC,0,2026-11-21T21:00:00.000Z
-401869953,2026,12,Troy,Georgia Southern,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-21T21:00:00.000Z
-401868294,2026,12,Houston Christian,UT Rio Grande Valley,fcs,fcs,Southland,Southland,0,2026-11-21T22:00:00.000Z
-401868069,2026,12,Central Arkansas,Austin Peay,fcs,fcs,UAC,UAC,0,2026-11-21T22:00:00.000Z
-401868100,2026,12,Idaho State,Idaho,fcs,fcs,Big Sky,Big Sky,0,2026-11-21T23:00:00.000Z
-401860920,2026,12,Texas State,Washington State,fbs,fbs,Pac-12,Pac-12,0,2026-11-21T23:00:00.000Z
-401858534,2026,12,USC,Maryland,fbs,fbs,Big Ten,Big Ten,0,2026-11-21T23:15:00.000Z
-401864544,2026,12,San José State,UNLV,fbs,fbs,Mountain West,Mountain West,0,2026-11-22T00:00:00.000Z
-401869141,2026,12,McNeese,Lamar,fcs,fcs,Southland,Southland,0,2026-11-22T00:00:00.000Z
-401869938,2026,12,Louisiana Tech,Arkansas State,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-22T00:00:00.000Z
-401856865,2026,12,Kansas State,Arizona,fbs,fbs,Big 12,Big 12,0,2026-11-22T00:00:00.000Z
-401858302,2026,12,Miami,Virginia Tech,fbs,fbs,ACC,ACC,0,2026-11-22T00:00:00.000Z
-401856753,2026,12,South Carolina,Georgia,fbs,fbs,SEC,SEC,0,2026-11-22T00:30:00.000Z
-401856751,2026,12,Missouri,Kentucky,fbs,fbs,SEC,SEC,0,2026-11-22T00:30:00.000Z
-401860918,2026,12,Fresno State,Colorado State,fbs,fbs,Pac-12,Pac-12,0,2026-11-22T00:30:00.000Z
-401858308,2026,12,California,Stanford,fbs,fbs,ACC,ACC,0,2026-11-22T00:30:00.000Z
-401858306,2026,12,Louisville,Pittsburgh,fbs,fbs,ACC,ACC,0,2026-11-22T00:30:00.000Z
-401858307,2026,12,Notre Dame,SMU,fbs,fbs,FBS Independents,ACC,0,2026-11-22T00:30:00.000Z
-401862836,2026,12,UAB,UTSA,fbs,fbs,American Athletic,American Athletic,0,2026-11-22T01:00:00.000Z
-401868287,2026,12,San Diego,Stetson,fcs,fcs,Pioneer,Pioneer,0,2026-11-22T01:00:00.000Z
-401856872,2026,12,TCU,Utah,fbs,fbs,Big 12,Big 12,0,2026-11-22T02:00:00.000Z
-401860925,2026,12,Boise State,San Diego State,fbs,fbs,Pac-12,Pac-12,0,2026-11-22T02:30:00.000Z
-401856870,2026,12,Arizona State,Oklahoma State,fbs,fbs,Big 12,Big 12,0,2026-11-22T03:15:00.000Z
-401864541,2026,12,Nevada,Hawai'i,fbs,fbs,Mountain West,Mountain West,0,2026-11-22T03:30:00.000Z
-401860919,2026,12,Oregon State,Utah State,fbs,fbs,Pac-12,Pac-12,0,2026-11-22T03:30:00.000Z
 401908999,2026,13,Concord,Ferrum,ii,ii,Mountain East,Carolinas,0,2026-11-24T18:00:00.000Z
-401866471,2026,13,Western Michigan,Miami (OH),fbs,fbs,Mid-American,Mid-American,0,2026-11-25T00:00:00.000Z
-401866470,2026,13,Eastern Michigan,Kent State,fbs,fbs,Mid-American,Mid-American,0,2026-11-25T00:00:00.000Z
-401868354,2026,13,Alabama State,Tuskegee,fcs,ii,SWAC,SIAC,0,2026-11-26T20:00:00.000Z
-401856879,2026,13,Texas Tech,TCU,fbs,fbs,Big 12,Big 12,0,2026-11-27T01:00:00.000Z
-401862840,2026,13,UTSA,Tulsa,fbs,fbs,American Athletic,American Athletic,0,2026-11-27T05:00:00.000Z
-401862838,2026,13,Memphis,Temple,fbs,fbs,American Athletic,American Athletic,0,2026-11-27T05:00:00.000Z
-401866472,2026,13,Akron,Buffalo,fbs,fbs,Mid-American,Mid-American,0,2026-11-27T17:00:00.000Z
-401856762,2026,13,Ole Miss,Mississippi State,fbs,fbs,SEC,SEC,0,2026-11-27T17:00:00.000Z
-401866473,2026,13,Ohio,Toledo,fbs,fbs,Mid-American,Mid-American,0,2026-11-27T17:00:00.000Z
-401858536,2026,13,Iowa,Nebraska,fbs,fbs,Big Ten,Big Ten,0,2026-11-27T17:00:00.000Z
-401869930,2026,13,South Alabama,App State,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-27T20:00:00.000Z
-401864549,2026,13,San José State,North Dakota State,fbs,fbs,Mountain West,Mountain West,0,2026-11-27T20:30:00.000Z
-401856759,2026,13,Florida State,Florida,fbs,fbs,ACC,SEC,0,2026-11-27T20:30:00.000Z
-401864546,2026,13,New Mexico,Air Force,fbs,fbs,Mountain West,Mountain West,0,2026-11-27T21:30:00.000Z
-401858544,2026,13,Wisconsin,Minnesota,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T00:30:00.000Z
-401856756,2026,13,Texas A&M,Texas,fbs,fbs,SEC,SEC,0,2026-11-28T00:30:00.000Z
-401856880,2026,13,Utah,West Virginia,fbs,fbs,Big 12,Big 12,0,2026-11-28T02:00:00.000Z
-401871103,2026,13,Old Dominion,Southern Miss,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-28T05:00:00.000Z
-401858538,2026,13,Indiana,Purdue,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T05:00:00.000Z
-401858311,2026,13,Miami,Boston College,fbs,fbs,ACC,ACC,0,2026-11-28T05:00:00.000Z
-401856874,2026,13,Houston,Baylor,fbs,fbs,Big 12,Big 12,0,2026-11-28T05:00:00.000Z
-401856873,2026,13,Arizona,Arizona State,fbs,fbs,Big 12,Big 12,0,2026-11-28T05:00:00.000Z
-401862837,2026,13,East Carolina,Florida Atlantic,fbs,fbs,American Athletic,American Athletic,0,2026-11-28T05:00:00.000Z
-401856876,2026,13,BYU,Cincinnati,fbs,fbs,Big 12,Big 12,0,2026-11-28T05:00:00.000Z
-401856761,2026,13,Kentucky,Louisville,fbs,fbs,SEC,ACC,0,2026-11-28T05:00:00.000Z
-401871102,2026,13,UL Monroe,Marshall,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-28T05:00:00.000Z
-401858316,2026,13,Stanford,SMU,fbs,fbs,ACC,ACC,0,2026-11-28T05:00:00.000Z
-401858541,2026,13,Oregon,Washington,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T05:00:00.000Z
-401858314,2026,13,Syracuse,Notre Dame,fbs,fbs,ACC,FBS Independents,0,2026-11-28T05:00:00.000Z
-401858539,2026,13,Maryland,Penn State,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T05:00:00.000Z
-401858537,2026,13,Northwestern,Illinois,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T05:00:00.000Z
-401869959,2026,13,Georgia State,Louisiana,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-28T05:00:00.000Z
-401858543,2026,13,UCLA,USC,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T05:00:00.000Z
-401856760,2026,13,Georgia,Georgia Tech,fbs,fbs,SEC,ACC,0,2026-11-28T05:00:00.000Z
-401862842,2026,13,Charlotte,Navy,fbs,fbs,American Athletic,American Athletic,0,2026-11-28T05:00:00.000Z
-401856764,2026,13,Clemson,South Carolina,fbs,fbs,ACC,SEC,0,2026-11-28T05:00:00.000Z
-401862841,2026,13,Rice,Army,fbs,fbs,American Athletic,American Athletic,0,2026-11-28T05:00:00.000Z
-401858542,2026,13,Rutgers,Michigan State,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T05:00:00.000Z
-401861969,2026,13,Wyoming,UConn,fbs,fbs,Mountain West,FBS Independents,0,2026-11-28T05:00:00.000Z
-401862839,2026,13,South Florida,Tulane,fbs,fbs,American Athletic,American Athletic,0,2026-11-28T05:00:00.000Z
-401856763,2026,13,Missouri,Oklahoma,fbs,fbs,SEC,SEC,0,2026-11-28T05:00:00.000Z
-401858312,2026,13,Wake Forest,Duke,fbs,fbs,ACC,ACC,0,2026-11-28T05:00:00.000Z
-401858317,2026,13,Virginia Tech,Virginia,fbs,fbs,ACC,ACC,0,2026-11-28T05:00:00.000Z
-401856878,2026,13,Iowa State,Kansas State,fbs,fbs,Big 12,Big 12,0,2026-11-28T05:00:00.000Z
-401858313,2026,13,North Carolina,NC State,fbs,fbs,ACC,ACC,0,2026-11-28T05:00:00.000Z
-401862843,2026,13,North Texas,UAB,fbs,fbs,American Athletic,American Athletic,0,2026-11-28T05:00:00.000Z
-401864550,2026,13,Northern Illinois,UTEP,fbs,fbs,Mountain West,Mountain West,0,2026-11-28T05:00:00.000Z
-401869954,2026,13,Georgia Southern,Louisiana Tech,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-28T05:00:00.000Z
-401856875,2026,13,Colorado,UCF,fbs,fbs,Big 12,Big 12,0,2026-11-28T05:00:00.000Z
-401869947,2026,13,James Madison,Coastal Carolina,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-28T05:00:00.000Z
-401856757,2026,13,Alabama,Auburn,fbs,fbs,SEC,SEC,0,2026-11-28T05:00:00.000Z
-401856758,2026,13,Arkansas,LSU,fbs,fbs,SEC,SEC,0,2026-11-28T05:00:00.000Z
-401856765,2026,13,Vanderbilt,Tennessee,fbs,fbs,SEC,SEC,0,2026-11-28T05:00:00.000Z
-401856877,2026,13,Oklahoma State,Kansas,fbs,fbs,Big 12,Big 12,0,2026-11-28T05:00:00.000Z
-401858315,2026,13,California,Pittsburgh,fbs,fbs,ACC,ACC,0,2026-11-28T05:00:00.000Z
-401858540,2026,13,Ohio State,Michigan,fbs,fbs,Big Ten,Big Ten,0,2026-11-28T17:00:00.000Z
-401866474,2026,13,Ball State,Central Michigan,fbs,fbs,Mid-American,Mid-American,0,2026-11-28T17:00:00.000Z
-401866475,2026,13,Bowling Green,Massachusetts,fbs,fbs,Mid-American,Mid-American,0,2026-11-28T17:00:00.000Z
-401934579,2026,13,Washington & Jefferson,Christopher Newport,iii,iii,Presidents',New Jersey,0,2026-11-28T17:00:00.000Z
-401934577,2026,13,Hampden Sydney,Merchant Marine,iii,iii,Old Dominion,NEWMAC,0,2026-11-28T17:00:00.000Z
-401934581,2026,13,Utica,Dickinson,iii,iii,Empire 8,Centennial,0,2026-11-28T17:00:00.000Z
-401934578,2026,13,Springfield,Wesleyan (CT),iii,iii,NEWMAC,NESCAC,0,2026-11-28T17:00:00.000Z
-401934575,2026,13,Mary Hardin Baylor,Trinity (TX),iii,iii,American Southwest,Southern Athletic,0,2026-11-28T18:00:00.000Z
-401934580,2026,13,Concordia (WI),Linfield,iii,iii,NACC,Northwest,0,2026-11-28T18:00:00.000Z
-401934576,2026,13,North Central College,DePauw,iii,iii,CCIW,North Coast,0,2026-11-28T18:00:00.000Z
-401870804,2026,13,Western Kentucky,Kennesaw State,fbs,fbs,Conference USA,Conference USA,0,2026-11-28T18:00:00.000Z
-401934582,2026,13,Wisconsin Platteville,Hope,iii,iii,Wisconsin,Michigan,0,2026-11-28T18:00:00.000Z
-401871063,2026,13,Missouri State,Liberty,fbs,fbs,Conference USA,Conference USA,0,2026-11-28T19:00:00.000Z
-401868957,2026,13,Southern,Grambling,fcs,fcs,SWAC,SWAC,1,2026-11-28T19:00:00.000Z
-401871083,2026,13,Middle Tennessee,New Mexico State,fbs,fbs,Conference USA,Conference USA,0,2026-11-28T19:00:00.000Z
-401871082,2026,13,Florida International,Sam Houston,fbs,fbs,Conference USA,Conference USA,0,2026-11-28T19:00:00.000Z
-401869939,2026,13,Arkansas State,Troy,fbs,fbs,Sun Belt,Sun Belt,0,2026-11-28T20:00:00.000Z
-401871062,2026,13,Delaware,Jacksonville State,fbs,fbs,Conference USA,Conference USA,0,2026-11-28T20:30:00.000Z
-401864548,2026,13,UNLV,Nevada,fbs,fbs,Mountain West,Mountain West,0,2026-11-29T02:00:00.000Z
-401864547,2026,13,Hawai'i,Sacramento State,fbs,fbs,Mountain West,Mid-American,0,2026-11-29T04:00:00.000Z
+401937280,2026,14,Endicott,Springfield,iii,iii,Commonwealth Coast,NEWMAC,0,2026-12-05T17:00:00.000Z
+401934110,2026,14,Youngstown State,Tennessee Tech,fcs,fcs,MVFC,Southern,0,2026-12-05T17:00:00.000Z
+401934104,2026,14,Mercer,North Dakota,fcs,fcs,Southern,MVFC,0,2026-12-05T17:00:00.000Z
+401937273,2026,14,SUNY Cortland,Merchant Marine,iii,iii,Empire 8,NEWMAC,0,2026-12-05T17:00:00.000Z
+401937275,2026,14,Baldwin Wallace,Utica,iii,iii,Ohio,Empire 8,0,2026-12-05T17:00:00.000Z
+401869536,2026,14,Buffalo,Toledo,fbs,fbs,Mid-American,Mid-American,1,2026-12-05T17:00:00.000Z
+401858318,2026,14,Miami,Wake Forest,fbs,fbs,ACC,ACC,1,2026-12-05T17:00:00.000Z
+401935693,2026,14,Southeastern Oklahoma State,Central Missouri,ii,ii,Great American,Mid America,1,2026-12-05T17:00:00.000Z
+401935694,2026,14,Northeastern State,Chadron State,ii,ii,Independent DII,Rocky Mountain,0,2026-12-05T18:00:00.000Z
+401937274,2026,14,Wisconsin Platteville,Hardin Simmons,iii,iii,Wisconsin,American Southwest,0,2026-12-05T18:00:00.000Z
+401937277,2026,14,Wheaton (IL),Christopher Newport,iii,iii,CCIW,New Jersey,0,2026-12-05T18:00:00.000Z
+401937295,2026,14,UNC Pembroke,Carson Newman,ii,ii,Carolinas,South Atlantic,0,2026-12-05T18:00:00.000Z
+401937294,2026,14,Ferris State,Michigan Tech,ii,ii,GLIAC,GLIAC,0,2026-12-05T18:00:00.000Z
+401937278,2026,14,Wisconsin Whitewater,Mary Hardin Baylor,iii,iii,Wisconsin,American Southwest,0,2026-12-05T18:00:00.000Z
+401937293,2026,14,Slippery Rock,Kutztown,ii,ii,Pennsylvania State Athletic,Pennsylvania State Athletic,0,2026-12-05T18:00:00.000Z
+401937276,2026,14,Saint John's (MN),DePauw,iii,iii,Minnesota,North Coast,0,2026-12-05T18:00:00.000Z
+401934109,2026,14,Stephen F. Austin,Lehigh,fcs,fcs,Southland,Patriot,0,2026-12-05T19:00:00.000Z
+401872642,2026,14,Prairie View A&M,Alabama A&M,fcs,fcs,SWAC,SWAC,0,2026-12-05T19:00:00.000Z
+401934108,2026,14,Lamar,Austin Peay,fcs,fcs,Southland,UAC,0,2026-12-05T19:00:00.000Z
+401937279,2026,14,Linfield,Wartburg,iii,iii,Northwest,American Rivers,0,2026-12-05T20:00:00.000Z
+401937297,2026,14,CSU Pueblo,Harding,ii,ii,Rocky Mountain,Great American,0,2026-12-05T20:00:00.000Z
+401934107,2026,14,South Dakota State,Weber State,fcs,fcs,MVFC,Big Sky,0,2026-12-05T20:00:00.000Z
+401934105,2026,14,Montana State,Harvard,fcs,fcs,Big Sky,Ivy,0,2026-12-05T20:00:00.000Z
+401934106,2026,14,Tarleton State,Montana,fcs,fcs,UAC,Big Sky,0,2026-12-05T21:00:00.000Z
+401869545,2026,14,Georgia,Texas,fbs,fbs,SEC,SEC,1,2026-12-05T21:00:00.000Z
+401869532,2026,14,UTSA,North Texas,fbs,fbs,American Athletic,American Athletic,0,2026-12-06T01:00:00.000Z
+401869534,2026,14,Indiana,UCLA,fbs,fbs,Big Ten,Big Ten,1,2026-12-06T01:00:00.000Z
+401934103,2026,14,South Dakota,Northern Arizona,fcs,fcs,MVFC,Big Sky,0,2026-12-06T03:00:00.000Z
 401862844,2026,15,Army,Navy,fbs,fbs,American Athletic,American Athletic,1,2026-12-12T20:00:00.000Z
