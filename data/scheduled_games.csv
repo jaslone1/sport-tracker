@@ -6,32 +6,14 @@ game_id,season,week,home_team,away_team,home_classification,away_classification,
 401908370,2026,7,McMurry,Westgate Christian University,iii,,American Southwest,,0,2026-10-17T17:00:00.000Z
 401873412,2026,11,The College of New Jersey,Kean,iii,iii,New Jersey,New Jersey,0,2026-11-14T05:00:00.000Z
 401908999,2026,13,Concord,Ferrum,ii,ii,Mountain East,Carolinas,0,2026-11-24T18:00:00.000Z
-401937280,2026,14,Endicott,Springfield,iii,iii,Commonwealth Coast,NEWMAC,0,2026-12-05T17:00:00.000Z
-401934110,2026,14,Youngstown State,Tennessee Tech,fcs,fcs,MVFC,Southern,0,2026-12-05T17:00:00.000Z
-401934104,2026,14,Mercer,North Dakota,fcs,fcs,Southern,MVFC,0,2026-12-05T17:00:00.000Z
-401937273,2026,14,SUNY Cortland,Merchant Marine,iii,iii,Empire 8,NEWMAC,0,2026-12-05T17:00:00.000Z
-401937275,2026,14,Baldwin Wallace,Utica,iii,iii,Ohio,Empire 8,0,2026-12-05T17:00:00.000Z
-401869536,2026,14,Buffalo,Toledo,fbs,fbs,Mid-American,Mid-American,1,2026-12-05T17:00:00.000Z
-401858318,2026,14,Miami,Wake Forest,fbs,fbs,ACC,ACC,1,2026-12-05T17:00:00.000Z
-401935693,2026,14,Southeastern Oklahoma State,Central Missouri,ii,ii,Great American,Mid America,1,2026-12-05T17:00:00.000Z
-401935694,2026,14,Northeastern State,Chadron State,ii,ii,Independent DII,Rocky Mountain,0,2026-12-05T18:00:00.000Z
-401937274,2026,14,Wisconsin Platteville,Hardin Simmons,iii,iii,Wisconsin,American Southwest,0,2026-12-05T18:00:00.000Z
-401937277,2026,14,Wheaton (IL),Christopher Newport,iii,iii,CCIW,New Jersey,0,2026-12-05T18:00:00.000Z
-401937295,2026,14,UNC Pembroke,Carson Newman,ii,ii,Carolinas,South Atlantic,0,2026-12-05T18:00:00.000Z
-401937294,2026,14,Ferris State,Michigan Tech,ii,ii,GLIAC,GLIAC,0,2026-12-05T18:00:00.000Z
-401937278,2026,14,Wisconsin Whitewater,Mary Hardin Baylor,iii,iii,Wisconsin,American Southwest,0,2026-12-05T18:00:00.000Z
-401937293,2026,14,Slippery Rock,Kutztown,ii,ii,Pennsylvania State Athletic,Pennsylvania State Athletic,0,2026-12-05T18:00:00.000Z
-401937276,2026,14,Saint John's (MN),DePauw,iii,iii,Minnesota,North Coast,0,2026-12-05T18:00:00.000Z
-401934109,2026,14,Stephen F. Austin,Lehigh,fcs,fcs,Southland,Patriot,0,2026-12-05T19:00:00.000Z
-401872642,2026,14,Prairie View A&M,Alabama A&M,fcs,fcs,SWAC,SWAC,0,2026-12-05T19:00:00.000Z
-401934108,2026,14,Lamar,Austin Peay,fcs,fcs,Southland,UAC,0,2026-12-05T19:00:00.000Z
-401937279,2026,14,Linfield,Wartburg,iii,iii,Northwest,American Rivers,0,2026-12-05T20:00:00.000Z
-401937297,2026,14,CSU Pueblo,Harding,ii,ii,Rocky Mountain,Great American,0,2026-12-05T20:00:00.000Z
-401934107,2026,14,South Dakota State,Weber State,fcs,fcs,MVFC,Big Sky,0,2026-12-05T20:00:00.000Z
-401934105,2026,14,Montana State,Harvard,fcs,fcs,Big Sky,Ivy,0,2026-12-05T20:00:00.000Z
-401934106,2026,14,Tarleton State,Montana,fcs,fcs,UAC,Big Sky,0,2026-12-05T21:00:00.000Z
-401869545,2026,14,Georgia,Texas,fbs,fbs,SEC,SEC,1,2026-12-05T21:00:00.000Z
-401869532,2026,14,UTSA,North Texas,fbs,fbs,American Athletic,American Athletic,0,2026-12-06T01:00:00.000Z
-401869534,2026,14,Indiana,UCLA,fbs,fbs,Big Ten,Big Ten,1,2026-12-06T01:00:00.000Z
-401934103,2026,14,South Dakota,Northern Arizona,fcs,fcs,MVFC,Big Sky,0,2026-12-06T03:00:00.000Z
+401934111,2026,15,Montana State,Mercer,fcs,fcs,Big Sky,Southern,0,2026-12-12T02:00:00.000Z
+401934112,2026,15,South Dakota State,Youngstown State,fcs,fcs,MVFC,MVFC,0,2026-12-12T17:00:00.000Z
+401938678,2026,15,Ferris State,UNC Pembroke,ii,ii,GLIAC,Carolinas,0,2026-12-12T17:00:00.000Z
+401938639,2026,15,Baldwin Wallace,Wisconsin Platteville,iii,iii,Ohio,Wisconsin,0,2026-12-12T17:00:00.000Z
+401938641,2026,15,SUNY Cortland,Endicott,iii,iii,Empire 8,Commonwealth Coast,0,2026-12-12T17:00:00.000Z
+401938638,2026,15,Wheaton (IL),Linfield,iii,iii,CCIW,Northwest,0,2026-12-12T18:00:00.000Z
+401938640,2026,15,Wisconsin Whitewater,Saint John's (MN),iii,iii,Wisconsin,Minnesota,0,2026-12-12T18:00:00.000Z
+401934114,2026,15,Stephen F. Austin,Austin Peay,fcs,fcs,Southland,UAC,0,2026-12-12T20:00:00.000Z
 401862844,2026,15,Army,Navy,fbs,fbs,American Athletic,American Athletic,1,2026-12-12T20:00:00.000Z
+401938677,2026,15,Slippery Rock,Harding,ii,ii,Pennsylvania State Athletic,Great American,0,2026-12-12T20:30:00.000Z
+401934113,2026,15,Tarleton State,South Dakota,fcs,fcs,UAC,MVFC,0,2026-12-13T00:45:00.000Z
