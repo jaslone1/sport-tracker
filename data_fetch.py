@@ -20,9 +20,9 @@ def fetch_and_merge():
 
         game_context = {
             g['id']: {
-                'neutral': 1 if g.get('neutral_site') else 0,
-                'h_pts': g.get('home_points'),
-                'a_pts': g.get('away_points')
+                'neutral': 1 if (g.get('neutral_site') or g.get('neutralSite')) else 0,
+                'h_pts': g.get('home_points') if g.get('home_points') is not None else g.get('homePoints'),
+                'a_pts': g.get('away_points') if g.get('away_points') is not None else g.get('awayPoints'),
             }
             for g in g_data if isinstance(g, dict)
         }
@@ -43,7 +43,7 @@ def fetch_and_merge():
                     "game_id": gid,
                     "year": year,
                     "week": week,
-                    "neutral_site": ctx.get('neutral', 0)
+                    "neutral_site": ctx.get('neutral', 0),
                 }
 
                 h_pts, a_pts = ctx.get('h_pts'), ctx.get('a_pts')
@@ -72,8 +72,12 @@ def fetch_and_merge():
                         if cat == 'rushingAttempts' or cat == 'completionAttempts':
                             row[f"{prefix}{cat}"] = float(val.split('-')[-1] if '-' in val else val)
 
-                row["home_points"] = h_pts if h_pts is not None else 0
-                row["away_points"] = a_pts if a_pts is not None else 0
+                # Skip unplayed/scheduled future games so they aren't saved as 0-0 losses
+                if h_pts is None or a_pts is None:
+                    continue
+
+                row["home_points"] = float(h_pts)
+                row["away_points"] = float(a_pts)
                 row["home_win"] = 1 if row["home_points"] > row["away_points"] else 0
                 all_game_records.append(row)
 
@@ -92,7 +96,7 @@ def fetch_scheduled_fbs_games():
     print("📅 Fetching scheduled FBS games...")
     current_year = datetime.now().year
 
-    g_url = f"https://api.collegefootballdata.com/games?year={current_year}&seasonType=regular"
+    g_url = f"https://api.collegefootballdata.com/games?year={current_year}&seasonType=both"
     g_data = requests.get(g_url, headers=HEADERS).json()
 
     if not isinstance(g_data, list):
@@ -105,6 +109,7 @@ def fetch_scheduled_fbs_games():
             scheduled_games.append({
                 'game_id': game.get('id'),
                 'season': game.get('season'),
+                'season_type': game.get('seasonType', 'regular'),
                 'week': game.get('week'),
                 'home_team': game.get('homeTeam'),
                 'away_team': game.get('awayTeam'),
@@ -113,7 +118,8 @@ def fetch_scheduled_fbs_games():
                 'home_conference': game.get('homeConference'),
                 'away_conference': game.get('awayConference'),
                 'neutral_site': 1 if game.get('neutralSite') else 0,
-                'start_date': game.get('startDate')
+                'start_date': game.get('startDate'),
+                'notes': game.get('notes', '')  # Bowl / CFP round name
             })
 
     df_scheduled = pd.DataFrame(scheduled_games)
@@ -128,4 +134,5 @@ def fetch_scheduled_fbs_games():
 
 
 if __name__ == "__main__":
+    fetch_and_merge()
     fetch_scheduled_fbs_games()

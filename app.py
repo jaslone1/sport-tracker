@@ -357,7 +357,9 @@ def get_all_predictions(df, lookup_df):
     for _, row in df.iterrows():
         h_team = row["h_team"]
         a_team = row["a_team"]
-        res = predict_matchup(h_team, a_team, False, model, lookup_df)
+        raw_neutral = row.get("neutral_site", False)
+        is_neutral = bool(raw_neutral) if pd.notna(raw_neutral) else False
+        res = predict_matchup(h_team, a_team, is_neutral, model, lookup_df)
 
         if not res:
             predictions.append(
@@ -394,11 +396,27 @@ schedule_df = load_scheduled_games()
 st.sidebar.markdown("### Filters")
 
 if not schedule_df.empty:
-    # Week Selection
-    all_weeks = sorted(schedule_df["week"].dropna().unique().tolist())
-    default_week = 15 if 15 in all_weeks else all_weeks[0]
-    selected_week = st.sidebar.selectbox("Week", all_weeks, index=all_weeks.index(default_week))
-    filtered_df = schedule_df[schedule_df["week"] == selected_week]
+    # Season Type Selection (Regular Season vs. Postseason / Bowls & CFP)
+    if "season_type" in schedule_df.columns:
+        season_types = schedule_df["season_type"].dropna().unique().tolist()
+        # Default to postseason if postseason games exist in the schedule
+        default_st = "postseason" if "postseason" in season_types else season_types[0]
+        selected_season_type = st.sidebar.selectbox(
+            "Season Type",
+            season_types,
+            index=season_types.index(default_st),
+            format_func=lambda x: "Postseason (Bowls & CFP)" if x == "postseason" else "Regular Season",
+        )
+        filtered_df = schedule_df[schedule_df["season_type"] == selected_season_type]
+    else:
+        filtered_df = schedule_df.copy()
+
+    # Week Selection (for Regular Season; Postseason shows all bowls/CFP rounds together)
+    if "season_type" not in schedule_df.columns or selected_season_type != "postseason":
+        all_weeks = sorted(filtered_df["week"].dropna().unique().tolist())
+        default_week = 15 if 15 in all_weeks else all_weeks[-1]
+        selected_week = st.sidebar.selectbox("Week", all_weeks, index=all_weeks.index(default_week))
+        filtered_df = filtered_df[filtered_df["week"] == selected_week]
 
     # Division Selection
     all_divisions = sorted(
